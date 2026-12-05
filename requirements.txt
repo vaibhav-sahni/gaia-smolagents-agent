@@ -1,0 +1,15 @@
+smolagents[litellm] @ git+https://github.com/huggingface/smolagents.git@9c29c0e00ee86a7eafc0368260ba2500605da09b
+litellm==1.67.2
+requests
+pandas
+openpyxl
+pydantic
+python-dotenv
+tavily-python==0.7.13
+ddgs
+duckduckgo_search
+wikipedia==1.4.0
+markdownify
+beautifulsoup4
+youtube-transcript-api==1.2.3
+huggingface_hub
